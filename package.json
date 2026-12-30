@@ -1,0 +1,26 @@
+{
+  "name": "pocket-fair",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "A fictional two-venue cash-flow comparison with four local Knolo receipts.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node run.mjs"
+  },
+  "dependencies": {
+    "@knolo/cli": "6.2.11",
+    "@knolo/box": "0.1.2",
+    "@knolo/mcp": "0.2.4",
+    "@knolo/core": "6.2.4",
+    "@knolo/tools": "0.2.2",
+    "@knolo/exchange": "0.1.1",
+    "@modelcontextprotocol/server": "2.3.1",
+    "@modelcontextprotocol/core": "2.3.1",
+    "zod": "4.2.1",
+    "typescript": "5.9.3"
+  }
+}
